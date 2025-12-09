@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIT B.L.A.Z.E — Teen Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Video -->
+    <video autoplay muted loop id="bg-video">
+        <source src="video/background.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <header>
+        <h1>KIT B.L.A.Z.E</h1>
+        <p class="subtitle">A safe space for teens to check-in and feel supported</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Your Check-In</h2>
+
+            <label>Age</label>
+            <input type="number" id="age">
+
+            <label>How are you feeling?</label>
+            <select id="feeling">
+                <option value="">Choose one</option>
+                <option>Sad</option>
+                <option>Anxious</option>
+                <option>Stressed</option>
+                <option>Lonely</option>
+                <option>Angry</option>
+                <option>Overwhelmed</option>
+            </select>
+
+            <button onclick="getAdvice()">Get Support</button>
+
+            <div id="advice-box"></div>
+        </section>
+
+        <section class="card contact">
+            <h2>Contact</h2>
+            <p>Email: <span id="email">your-email@example.com</span></p>
+            <p>Phone: <span id="phone">+263 ________</span></p>
+            <p class="note">For supportive conversation with a trusted person.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

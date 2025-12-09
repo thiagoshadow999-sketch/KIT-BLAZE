@@ -1,0 +1,37 @@
+function getAdvice() {
+    const feeling = document.getElementById("feeling").value;
+    const adviceBox = document.getElementById("advice-box");
+
+    let advice = "";
+
+    switch(feeling) {
+        case "Sad":
+            advice = "Try talking to someone you trust or doing one calming activity, like music or drawing.";
+            break;
+
+        case "Anxious":
+            advice = "Try slow breathing: inhale 4 seconds, hold 4, exhale 4. Focus on things around you to stay grounded.";
+            break;
+
+        case "Stressed":
+            advice = "Take things step by step. Break big tasks into small ones, and give yourself a short break.";
+            break;
+
+        case "Lonely":
+            advice = "Reach out to a friendly classmate or join a safe group. You're not alone, even when it feels like it.";
+            break;
+
+        case "Angry":
+            advice = "Pause and take a moment. A short walk or stretching can help release the tension.";
+            break;
+
+        case "Overwhelmed":
+            advice = "Choose just one thing to focus on right now. Small steps are enough.";
+            break;
+
+        default:
+            advice = "Please choose a feeling to get support.";
+    }
+
+    adviceBox.innerHTML = advice;
+}
